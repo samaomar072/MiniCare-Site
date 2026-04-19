@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniCare - العناية اليومية في جيبك</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Promo Bar -->
+    <div class="promo-bar">
+        🎉 عرض خاص: اشتري 2 واحصل على الثالث مجاناً! استخدمي كود: MINICARE30
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">MiniCare</a>
+            <div class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="shop.html">المتجر</a>
+                <a href="about.html">عنا</a>
+                <a href="cart.html">السلة</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>العناية اليومية<br>في جيبكِ</h1>
+        <p>منتجات مصغرة فاخرة للبشرة<br>مثالية للحياة اليومية السريعة</p>
+        <a href="shop.html" class="btn">تسوقي الآن</a>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products-grid">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=250&fit=crop" alt="Sun Shield" class="product-image">
+            <div class="product-info">
+                <h3>Sun Shield Wand</h3>
+                <div class="price">99 ر.س</div>
+                <a href="shop.html" class="btn">أضيفي للسلة</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1574169208507-84376144848b?w=400&h=250&fit=crop" alt="Moisturizer" class="product-image">
+            <div class="product-info">
+                <h3>Hydra Mist</h3>
+                <div class="price">79 ر.س</div>
+                <a href="shop.html" class="btn">أضيفي للسلة</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1625772299848-361b803ffa25?w=400&h=250&fit=crop" alt="Lip Care" class="product-image">
+            <div class="product-info">
+                <h3>Lip Elixir</h3>
+                <div class="price">59 ر.س</div>
+                <a href="shop.html" class="btn">أضيفي للسلة</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 MiniCare. جميع الحقوق محفوظة. | صُنع بحب للبشرة المصرية ✨</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
